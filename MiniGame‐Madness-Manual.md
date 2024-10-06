@@ -1,5 +1,6 @@
-# Menu 
-
+# Main Menu 
+- Use <kbd>Up Arrow</kbd> or <kbd>Down Arrow</kbd> to move through main menu.
+- Use <kbd>enter</kbd> to select a game to exit the application.
 
 # How to play 
 - [Hnefatafl](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Hnefatafl) a chess alternative. 
