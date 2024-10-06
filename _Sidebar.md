@@ -1,1 +1,1 @@
-# Henefefal
+## [Hnefatafl](Hnefatafl)
