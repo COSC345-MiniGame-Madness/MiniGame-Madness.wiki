@@ -1,4 +1,4 @@
-Hnefatafl is a classic strategy board game played between two players: White (the Attacker) and Black (the Defender). The objective of the game varies based on your role:
+Hnefatafl is a classic strategy board game played between two players: White (Defender) and Black (Attacker). The objective of the game varies based on your role:
 
 - **Black (Attacker)**: Capture the Black King.
 - **White (Defender)**: Protect the King and ensure it escapes to one of the corners of the board.
@@ -13,7 +13,7 @@ Hnefatafl is a classic strategy board game played between two players: White (th
 At the start, you will choose to play as either **White(W)** or **Black(B)**.
 
 #### Making a Move:
-Moves are indicated in a format like A1 B2, where A1 is the source position and B2 is the target position.
+Moves are indicated in a format of A1 B2, where A1 is the source position and B2 is the target position.
 Valid moves involve sliding a piece any number of spaces horizontally or vertically (not diagonally) to an empty square.
 
 #### Capturing Pieces:
