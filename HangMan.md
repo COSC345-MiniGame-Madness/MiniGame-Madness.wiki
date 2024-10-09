@@ -3,11 +3,11 @@
 Hangman is a classic word-guessing game where one player tries to guess a hidden word by suggesting letters. Each incorrect guess results in a part of a hangman being drawn. The game ends when the player either guesses the word correctly or the entire hangman is drawn.
 
 ## Game Setup
-- **Word Source**: The game selects a random word from a predefined word list based on the difficulty level.
+- **Word Source**: The game selects a random word from a predefined word list based on the difficulty level(which is based on size of the word).
 - **Difficulty Levels**:
-  - `1` for Easy (words from an easy list)
-  - `2` for Medium (words from a medium list)
-  - `3` for Hard (words from a hard list)
+  - `1` for Easy (words from an easy list are <4 )
+  - `2` for Medium (words from a medium list are between 5-8)
+  - `3` for Hard (words from a hard list are >9 )
 
 ## Gameplay
 - **Making a Guess**:
