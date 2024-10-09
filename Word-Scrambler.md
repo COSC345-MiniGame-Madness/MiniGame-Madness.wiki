@@ -11,7 +11,7 @@ Word Scrambler is a word-guessing game where the player must unscramble a random
 
 ## Gameplay
 - **Making a Guess**:
-  - The game will display a scrambled word (e.g., `pscraembl` for "scramble").
+  - The game will display a scrambled word (e.g., `crlsbmea` for "scramble").
   - You must type a word that you believe is the correct unscrambled version.
   - You have up to 10 attempts to guess the correct word.
   
