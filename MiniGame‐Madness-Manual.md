@@ -4,7 +4,7 @@
 
 # How to play 
 - [Hnefatafl](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Hnefatafl) a chess alternative. 
-- [Naughts and Crossess](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Naughts-And-Crosses)
+- [Naughts and Crossess](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Naughts-And-Crosses) a simple Naughts and crossess game
 
 # Code Documentation 
 Code documentation can be found [here](https://cosc345-minigame-madness.github.io/MiniGame-Madness/) using doxygen to generate code docs. 
