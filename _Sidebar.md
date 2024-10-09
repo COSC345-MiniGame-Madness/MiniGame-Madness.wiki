@@ -3,3 +3,4 @@
 ### [Naughts and crossess](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Naughts-And-Crosses)
 ### [BattleShips](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/BattleShips)
 ### [HangMan](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/HangMan)
+### [Word Scrambler](https://github.com/COSC345-MiniGame-Madness/MiniGame-Madness/wiki/Word-Scrambler)
