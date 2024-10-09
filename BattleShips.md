@@ -20,7 +20,7 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
   - On your turn, enter the coordinates (row and column) where you want to fire, such as "27" for row 2, column 7, or "2 7" with a space.
   - The game will tell you whether your shot is a hit or a miss.
 
- ## Example grid:
+- **Example grid:**
 
 |   | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|---|
