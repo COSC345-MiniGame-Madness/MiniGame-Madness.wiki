@@ -17,7 +17,7 @@ Word Scrambler is a word-guessing game where the player must unscramble a random
   
 - **Hints**:
   - If you are stuck, you can type `"hint"`, which will reveal a hint (first, middle, and last letter) but will cost 2 attempts.
-  - Example hint: `"Hint: The first letter is 's', the middle letter is 'r', and the last letter is 'e'."`
+  - Example hint: `"Hint: The first letter is 's', the middle letter is 'a', and the last letter is 'e'."`
 
 - **Guessed Words**:
   - The game will display all previously guessed words to help you keep track.
