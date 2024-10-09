@@ -5,9 +5,9 @@ Hangman is a classic word-guessing game where one player tries to guess a hidden
 ## Game Setup
 - **Word Source**: The game selects a random word from a predefined word list based on the difficulty level(which is based on size of the word).
 - **Difficulty Levels**:
-  - `1` for Easy (words from an easy list are <4 )
+  - `1` for Easy (words from an easy list are <4)
   - `2` for Medium (words from a medium list are between 5-8)
-  - `3` for Hard (words from a hard list are >9 )
+  - `3` for Hard (words from a hard list are >9)
 
 ## Gameplay
 - **Making a Guess**:
