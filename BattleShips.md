@@ -11,7 +11,7 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
   - `Submarine` (3 spaces)
   - `Destroyer` (2 spaces)
 
-## Gameplay
+  Gameplay
 - **Placing Ships**:
   - Players can manually place their ships on the grid, or they can choose to auto-place them.
   - Ships can be placed horizontally or vertically but cannot overlap.
