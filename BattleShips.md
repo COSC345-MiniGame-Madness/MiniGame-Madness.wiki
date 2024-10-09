@@ -23,6 +23,7 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
   Example grid:
 
   |   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+  -----------------------------------------
   | 0 | . | . | . | . | . | . | . | . | . |
   | 1 | . | . | . | . | . | . | . | . | . | 
   | 2 | . | . | S | S | S | . | . | . | . |
