@@ -21,7 +21,9 @@ Noughts and Crosses is a classic two-player game where one player is `O` and the
   - The board is numbered as follows:
 
   | 7 | 8 | 9 |
+  |---|---|---|
   | 4 | 5 | 6 |
+  |---|---|---|
   | 1 | 2 | 3 |
 
 - You cannot place your symbol in a cell that is already occupied.
