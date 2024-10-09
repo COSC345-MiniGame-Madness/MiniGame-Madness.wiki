@@ -16,14 +16,12 @@ Hangman is a classic word-guessing game where one player tries to guess a hidden
   - If the guessed letter is incorrect, part of the hangman will be drawn.
   - The hangman drawing evolves with each incorrect guess:
 
+```
+
   +---+
-
       |
-
       |
-
       |
-
      ===
 
   +---+
@@ -55,6 +53,8 @@ Hangman is a classic word-guessing game where one player tries to guess a hidden
  /|\  |
  / \  |
      ===
+
+```
 
 - **Tips**:
   - To stop the game at any time, type `"stop"`.
