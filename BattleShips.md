@@ -40,6 +40,7 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
 
 - **AI Moves**:
   - The AI will automatically select a target on its turn.
+  - The game will tell you where the AI shot and if it hit or missed.
 
 - **Tips**:
   - To stop the game at any time, type `"stop"`.
