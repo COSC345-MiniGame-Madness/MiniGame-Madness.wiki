@@ -14,6 +14,7 @@ Hangman is a classic word-guessing game where one player tries to guess a hidden
   - You will be presented with a series of underscores (`_`), representing the hidden word.
   - Guess a letter by typing it. If the letter is in the word, it will be revealed in the correct positions.
   - If the guessed letter is incorrect, part of the hangman will be drawn.
+  - After any guess the letter will be placed in the guessed letter section.
   - The hangman drawing evolves with each incorrect guess:
 
 ```
