@@ -14,7 +14,6 @@ Noughts and Crosses is a classic two-player game where one player is `O` and the
     - `2` for Medium AI  
     - `3` for Hard AI  
     - `4` for Player vs Player
-  - To stop the game at any time, type `"stop"`.
 
 - **Making a Move**:
   - When prompted, enter a number (1-9) corresponding to the cell where you want to place your symbol.  
@@ -30,7 +29,7 @@ Noughts and Crosses is a classic two-player game where one player is `O` and the
   - The AI will automatically make its move after yours, based on the selected difficulty.
 
 - **Tips**
-  - At any point where the game asks for input you can type stop to end the game
+  - To stop the game at any time, type `"stop"`.
 
 ## Winning the Game
 - You win by placing three of your symbols in a row, column, or diagonal. The game will announce:
