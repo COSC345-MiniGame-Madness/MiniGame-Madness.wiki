@@ -34,6 +34,8 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
   | 7 | . | . | . | . | . | . | . | . | . | . |
   | 8 | . | . | . | . | . | . | . | . | . | . |
   | 9 | . | . | . | . | . | . | . | . | . | . |
+  - A '.' repersents a blank space.
+  - a 'S' repersents a ship.
 
 
 - **AI Moves**:
@@ -49,4 +51,4 @@ Battleship is a classic strategy game where two players (or a player vs AI) try 
 
 ## Post-Game Options
 - After the game ends, you will be prompted:
-- `"Press Enter to exit..."` to return to the main menu or end the game.
+- `"Press Enter to exit..."` to return to the main menu.
