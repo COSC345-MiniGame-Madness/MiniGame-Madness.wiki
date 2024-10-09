@@ -18,8 +18,8 @@ Noughts and Crosses is a classic two-player game where one player is `O` and the
 
 - **Making a Move**:
   - When prompted, enter a number (1-9) corresponding to the cell where you want to place your symbol.  
-  - The board is numbered as follows:
   - You cannot place your symbol in a cell that is already occupied.
+  - The board is numbered as follows:
 
   | 7 | 8 | 9 |
   |---|---|---|
