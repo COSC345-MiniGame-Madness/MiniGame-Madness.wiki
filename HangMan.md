@@ -17,9 +17,13 @@ Hangman is a classic word-guessing game where one player tries to guess a hidden
   - The hangman drawing evolves with each incorrect guess:
 
   +---+
+
       |
+
       |
+
       |
+
      ===
 
   +---+
