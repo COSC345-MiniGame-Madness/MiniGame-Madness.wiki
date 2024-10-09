@@ -27,10 +27,10 @@ Noughts and Crosses is a classic two-player game where one player is `O` and the
   | 1 | 2 | 3 |
 
 - **AI Moves**:
-- The AI will automatically make its move after yours, based on the selected difficulty.
+  - The AI will automatically make its move after yours, based on the selected difficulty.
 
 - **Tips**
-- At any point where the game asks for input you can type stop to end the game
+  - At any point where the game asks for input you can type stop to end the game
 
 ## Winning the Game
 - You win by placing three of your symbols in a row, column, or diagonal. The game will announce:
