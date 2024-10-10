@@ -1,6 +1,6 @@
 # Sudoku
 
-Every line horizontally, vertically and sub-squares of 3x3 has one instance of a number.
+Every line horizontally and vertically and sub-squares of 3x3 has one instance of a number. Try to correctly input numbers into the correct square.
 
 ## Setup
 
@@ -26,6 +26,7 @@ Every line horizontally, vertically and sub-squares of 3x3 has one instance of a
 
 + **Inputting numbers**: 
   + Players can input numbers by typing in '-number- -x value-*-y value-'
+  + Based on the rules that every line horizontally and vertically and sub-squares of 3x3 has one instance of a number allowed.
   + The game only ends when all the numbers are in the correct place
   + or when the player surrenders by inputting '9999'
 
