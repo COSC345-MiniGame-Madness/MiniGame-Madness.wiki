@@ -1,0 +1,1 @@
+Win by occupying 4 consecutive squares whether it is diagonally, horizontally or vertically. Type in the column to drop the token and try to outsmart your opponent.
