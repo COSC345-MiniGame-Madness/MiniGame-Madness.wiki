@@ -1,6 +1,6 @@
 # Connect 4
 
-The classic vertical four-in-a-row game. Carefully decide where to drop a token in order to gain an edge over your opponent
+The classic vertical four-in-a-row game. Attempt to get 4-in-a-row by carefully deciding where to drop a token in order to gain an edge over your opponent.
 
 ## Setup
 + A grid of size [6][7] is made and cleared.
