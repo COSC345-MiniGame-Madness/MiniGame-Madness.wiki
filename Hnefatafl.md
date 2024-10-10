@@ -8,6 +8,8 @@ Hnefatafl is a classic strategy board game played between two players: `White` (
 - **`Black`**: 24 warriors.
 - **Starting Position**: `White`’s pieces are placed in the center, and `Black`'s pieces surround them.
 
+![image](https://github.com/user-attachments/assets/de4106dd-052a-454d-9aad-9cc37d7f5ecb)
+
 # Gameplay
 - **Choosing a Player**: At the start, you will choose to play as either `W` for White or `B` for black.
 
