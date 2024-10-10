@@ -40,7 +40,7 @@ Win by occupying 4 consecutive squares whether it is diagonally, horizontally or
   | 4 | 2 | 1 |   |   |   |   |   |
   | 5 | 1 | 2 | 1 |   | 1 |   |   |
   | 6 | 2 | 2 | 2 | 1 | 1 | 2 |   |
-+ In this case, player 1 wins through a diagonal 4-in-a-row.
+  + In this case, player 1 wins through a diagonal 4-in-a-row.
 
 + Or have your opponent surrender by typing 99.
   + Where the game will announce the surrenderer in red.
